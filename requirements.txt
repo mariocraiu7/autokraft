@@ -32,6 +32,7 @@ platformdirs==4.3.8
 pydantic==2.11.7
 pydantic_core==2.33.2
 pylint==3.3.7
+pytest==9.2.0
 python-dotenv==1.1.1
 PyYAML==6.0.2
 requests==2.32.4
